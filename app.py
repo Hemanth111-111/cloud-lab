@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello from PaaS"
+    return "Hello from PaaS - Updated!"
 
 if __name__ == "__main__":
     app.run()
